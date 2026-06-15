@@ -1,0 +1,23 @@
+# build output
+dist/
+# generated types
+.astro/
+# netlify CLI deploy state
+.netlify/
+# dependencies
+node_modules/
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# environment variables
+.env
+.env.*
+# macOS
+.DS_Store
+# local-only working notes (not for the public repo)
+docs/process-notes.md
+docs/research/
+# internal brainstorming artifacts (spec + plan) — keep local
+docs/superpowers/
